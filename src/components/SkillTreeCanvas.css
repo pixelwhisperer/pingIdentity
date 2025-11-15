@@ -1,0 +1,25 @@
+.skill-tree-canvas {
+  width: 100%;
+  height: 100%;
+  background: #f8f9fa;
+}
+
+.control-panel {
+  background: transparent;
+  padding: 16px;
+  min-width: 300px;
+}
+
+.react-flow__attribution {
+  font-size: 10px;
+}
+
+.react-flow__edge-path {
+  stroke: #2196f3;
+  stroke-width: 2;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #ff9800;
+  stroke-width: 3;
+}
